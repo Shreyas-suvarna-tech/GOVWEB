@@ -1,0 +1,44 @@
+# GovWEB - Public Transportation Management System
+
+## Project Description
+A web-based system for managing public transportation services and user interactions. This platform allows users to register, login, and access transportation-related services.
+
+## Features
+- User Registration & Authentication
+- Profile Management with Photo Upload
+- Address Management (City, State, Pincode)
+- Secure Login System
+- Session Management
+- User Dashboard
+
+## Technical Stack
+- PHP
+- MySQL/PDO
+- HTML/CSS
+- JavaScript
+
+## Installation
+1. Clone the repository
+2. Configure database settings in config.php
+3. Import the database schema
+4. Ensure proper permissions for upload directory
+5. Access through web server
+
+## Security Features
+- Password Protection
+- Session Management
+- Input Validation
+- File Upload Validation
+
+## Directory Structure
+- /public - Public facing web files
+- /controller - PHP controllers
+- /config - Configuration files
+- /upload - User uploads directory
+
+## Credits
+Original template by HTML Codex
+Modified and extended for transportation management system
+
+## License
+Please refer to LICENSE.txt for usage terms
